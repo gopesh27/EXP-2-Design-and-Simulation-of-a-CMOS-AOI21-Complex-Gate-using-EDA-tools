@@ -81,7 +81,7 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 2.	The circuit functionality was verified using transient analysis by applying different combinations of input signals A, B and C. The simulated output response was found to match the expected truth table.
 
 
-
+ 
 
 
 
